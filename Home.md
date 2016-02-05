@@ -1,11 +1,11 @@
 # Welcome to the 'cubx-webpackage-document-api' wiki!
 
 The *cubx-webpackage-document-api* provides the schema and schema-validation functions for the ``manifest.webpackage`` -file.
-A ``manifest.webpackage`` looks like this:
+
+A ``manifest.webpackage`` my look like this:
 
     {
-      "name": "my-webpackage",
-      "groupId": "org.example",
+      "name": "the-unique-name-of-my-webpackage",
       "version": "0.2.0",
       "modelVersion": "8.3.0",
       "docType": "webpackage",
@@ -27,6 +27,16 @@ A ``manifest.webpackage`` looks like this:
           }
       ],
       "artifacts": {
+        "apps": [
+           // 0..n apps
+        ],
         "compoundComponents": [
-      [...]
+           // 0..n compounds
+        ],
+        "elementaryComponents": [
+           // 0..n elementaries
+        ],
+        "utilities": [
+           // 0..n utilities
+        ]
     }

@@ -1,7 +1,7 @@
 ### manifest.webpackage: ``modelVersion`` (Change Notes)
 |  version | changes | links |
 |:-:|---|---|
-|**10.0.0**| **New version for cubx.core.rte@3.0.0 and above **: no changes in the schem, but created this new modelversion to mark future webpacakges working with cubx.core.rte@3.0.0 and above.|[explore](http://cubbles.github.io/cubx-webpackage-document-api/schema-explorer.html?schemaPath=master/lib/jsonSchema/manifestWebpackage-9.1.2.schema.json)|
+|**10.0.0**| **New version for cubx.core.rte\@3.0.0 and above **: no changes in the schem, but created this new modelversion to mark future webpacakges working with cubx.core.rte@3.0.0 and above.|[explore](http://cubbles.github.io/cubx-webpackage-document-api/schema-explorer.html?schemaPath=master/lib/jsonSchema/manifestWebpackage-9.1.2.schema.json)|
 |**9.1.2**| **BugFix**: updated regex for person name|[explore](http://cubbles.github.io/cubx-webpackage-document-api/schema-explorer.html?schemaPath=master/lib/jsonSchema/manifestWebpackage-9.1.2.schema.json)|
 |**9.1.1**| **BugFix**: in slotId is not allowed use "-"|[explore](http://cubbles.github.io/cubx-webpackage-document-api/schema-explorer.html?schemaPath=master/lib/jsonSchema/manifestWebpackage-9.1.1.schema.json)|
 | **9.1.0** | **New Feature**:  depenedency definition as an object instead a string; new property ``"dependencyExcludes"`` for all artifact types; ``"artifactId"`` instead ``"componentId"`` in member definitions | [explore](http://cubbles.github.io/cubx-webpackage-document-api/schema-explorer.html?schemaPath=master/lib/jsonSchema/manifestWebpackage-9.1.0.schema.json) |
